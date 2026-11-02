@@ -6,8 +6,13 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		00EC7451309948D60098D456 /* Server_Activity_Icons.icon in Resources */ = {isa = PBXBuildFile; fileRef = 00EC7450309948D60098D456 /* Server_Activity_Icons.icon */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* Server Activity.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Server Activity.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00EC7450309948D60098D456 /* Server_Activity_Icons.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = Server_Activity_Icons.icon; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -31,6 +36,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000010 /* Server Activity */,
+				00EC7450309948D60098D456 /* Server_Activity_Icons.icon */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -104,6 +110,7 @@
 		000000000000000140000000 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				00EC7451309948D60098D456 /* Server_Activity_Icons.icon in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
@@ -254,6 +261,8 @@
 		000000000000000111000000 /* Debug configuration for PBXNativeTarget "Server Activity" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Server_Activity_Icons;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -305,6 +314,8 @@
 		000000000000000112000000 /* Release configuration for PBXNativeTarget "Server Activity" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Server_Activity_Icons;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
