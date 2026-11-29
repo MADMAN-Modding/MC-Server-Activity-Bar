@@ -6,6 +6,7 @@ struct Preferences: View {
     @AppStorage("serverAddress") private var serverAddress: String = ""
     @AppStorage("headsToShow") private var headsToShow: Int = Constants
         .headCount
+    @AppStorage("username") private var username: String = ""
     @AppStorage("pollingFrequency") private var pollingFrequency: Int =
         Constants.pollingFrequency
     @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
@@ -29,16 +30,16 @@ struct Preferences: View {
                     setLaunchAtLogin(newValue)
                 }
 
-//            GridRow {
-//                HStack {
-//                    Stepper(
-//                        "Menu Bar Heads to Show",
-//                        value: $headsToShow,
-//                        in: 1...20
-//                    )
-//                    Text(headsToShow.formatted())
-//                }
-//            }.padding(5).contentMargins(5)
+            GridRow {
+                HStack {
+                    Text("Your Gamertag to Hide from Notifications: ")
+                    TextField(
+                        ("Gamertag"),
+                        text: $username,
+                        prompt: Text("Your Gamertag")
+                    )
+                }
+            }
             GridRow {
                 HStack {
                     Stepper(

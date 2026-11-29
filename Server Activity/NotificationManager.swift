@@ -30,25 +30,32 @@ final class NotificationManager {
         
         let content = UNMutableNotificationContent()
         
+        let username = UserDefaults.standard.string(forKey: "username") ?? ""
+        
         content.title = title
         
         var body: String = ""
         
         players.forEach({ player in
-            body += (player + ", ")
+            if (player != username) {
+                body += (player + ", ")
+            }
         })
         
-        body.removeLast()
-        body.removeLast()
-        
-        content.body = body
-        content.sound = .default
-        
-        let request = UNNotificationRequest(identifier: "player-join-leave", content: content, trigger: nil)
-        do {
-            try await center.add(request)
-        } catch {
-            print("Scheduling failed: \(error)")
+        // Remove trailing comma and space
+        if (!body.isEmpty) {
+            body.removeLast()
+            body.removeLast()
+            
+            content.body = body
+            content.sound = .default
+            
+            let request = UNNotificationRequest(identifier: "player-join-leave", content: content, trigger: nil)
+            do {
+                try await center.add(request)
+            } catch {
+                print("Scheduling failed: \(error)")
+            }
         }
     }
 }
